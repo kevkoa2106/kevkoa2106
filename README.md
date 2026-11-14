@@ -1,6 +1,6 @@
 # Hey, I'm Kevin/Khoa 👋
 
-Student exploring Machine Learning with Python and C++.
+Student exploring things about programming.
 
 ## Get in touch
 
