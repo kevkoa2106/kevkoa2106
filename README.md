@@ -4,7 +4,6 @@
   <a href="https://tenor.com/view/bocchi-the-rock-glitch-anime-bocchi-gif-27016262">
     <img src="https://media.tenor.com/n_6pnQypnGcAAAAC/bocchi-the-rock-glitch.gif" width="360" alt="Bocchi glitching out">
   </a><br>
-  <em>me when the bug disappears before I can show anyone</em>
 </p>
 
 I'm a student who builds games, desktop apps, and command-line tools. My favorite anime are <em>Bleach</em>, <em>Rascal Does Not Dream of Bunny Girl Senpai</em>, and <em>JoJo's Bizarre Adventure</em>.
